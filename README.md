@@ -64,7 +64,7 @@ Designed to stay minimal, fast, and intuitive.
 2. Visit `chrome://extensions/` in Google Chrome
 3. Enable **Developer mode**
 4. Click **Load unpacked**
-5. Select the `domainsense/` folder
+5. Select the `DomainSense/` folder
 
 Your extension is now active in Chrome.
 
@@ -109,7 +109,6 @@ Open an **issue** or **pull request** any time.
 ## ⚖️ License
 
 This project is available under the **MIT License**.
-(You can replace this with any license you prefer.)
 
 ---
 
