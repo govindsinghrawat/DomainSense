@@ -73,7 +73,7 @@ Your extension is now active in Chrome.
 ## 📁 Folder Structure
 
 ```
-domainsense/
+DomainSense/
   manifest.json
   background.js
   popup.html
