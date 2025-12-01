@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>DomainSense</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        margin: 12px;
+        min-width: 240px;
+      }
+
+      h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+        text-align: center;
+      }
+
+      button {
+        width: 100%;
+        padding: 8px 10px;
+        margin: 4px 0;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        font-size: 13px;
+      }
+
+      #groupTabs {
+        background: #2563eb;
+        color: #ffffff;
+      }
+
+      #ungroupTabs {
+        background: #e5e7eb;
+        color: #111827;
+      }
+
+      #saveGroups {
+        background: #10b981;
+        color: #ffffff;
+      }
+
+      button:hover {
+        opacity: 0.95;
+      }
+
+      button:active {
+        transform: scale(0.98);
+      }
+
+      .save-row {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 6px;
+      }
+
+      .save-row label {
+        font-size: 11px;
+        color: #4b5563;
+      }
+
+      #folderName {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 4px 6px;
+        font-size: 12px;
+        border-radius: 4px;
+        border: 1px solid #d1d5db;
+        color: #6b7280; /* greyed-out by default */
+        background: #f9fafb;
+      }
+
+      #folderName.user-edited {
+        color: #111827; /* dark when user edits */
+      }
+
+      #statusMessage {
+        font-size: 12px;
+        margin-top: 6px;
+        text-align: center;
+      }
+
+      small {
+        display: block;
+        margin-top: 6px;
+        color: #6b7280;
+        font-size: 11px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>DomainSense</h1>
+
+    <button id="groupTabs">Group Tabs by Domain</button>
+    <button id="ungroupTabs">Ungroup All Tabs</button>
+
+    <div class="save-row">
+      <label for="folderName">Bookmarks folder name (default: today):</label>
+      <input id="folderName" type="text" />
+      <button id="saveGroups">Save Tab Groups as Bookmarks</button>
+
+      <div id="statusMessage"></div>
+    </div>
+
+    <small>
+      If you edit the text above, your value will be used as the bookmarks folder
+      name; otherwise, today's date-based name is used.
+    </small>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
+
